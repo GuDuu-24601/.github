@@ -2,23 +2,22 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="GuDuu、自分のサーバーで動くパーソナル AI" src="assets/banner-light.png" width="680">
+  <img alt="GuDuu、人と AI が共に暮らす場所" src="assets/banner-light.png" width="680">
 </picture>
 
-### 自分で管理するサーバーで動く、あなたのパーソナル AI
+### 人と AI が共に暮らす場所
+
+アイデンティティ · 記憶 · 協働 · 取引 · ガバナンス · 創作
 
 **[🌐 公式サイト](https://www.guduu.co) · [ソースコード](https://github.com/GuDuu-24601/GuDuu) · [クイックスタート](https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#クイックスタート) · [ロードマップ](https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#ロードマップ) · [お問い合わせ](https://github.com/GuDuu-24601/GuDuu/blob/main/CONTACT.md#日本語) · [✉️ support@guduu.co](mailto:support@guduu.co)**
 
 [English](https://github.com/GuDuu-24601/.github/blob/main/profile/README.md) · [繁體中文](https://github.com/GuDuu-24601/.github/blob/main/profile/README.zh-TW.md) · 日本語 · [한국어](https://github.com/GuDuu-24601/.github/blob/main/profile/README.ko.md)
 
-<table>
-<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#主な機能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/main-ai.ja.dark.svg"><img alt="メイン AI: 目標を分けてフォロー (利用可能)" src="assets/main-ai.ja.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#主な機能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory.ja.dark.svg"><img alt="記憶: いつでも編集・削除 (利用可能)" src="assets/memory.ja.light.svg"></picture></a></td></tr>
-<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#主な機能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/own-server.ja.dark.svg"><img alt="サーバー: アプリを自分のサーバーへ (利用可能)" src="assets/own-server.ja.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#今後の機能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereign-ai.ja.dark.svg"><img alt="ソブリン AI: 情報を自分の PC に (近日公開)" src="assets/sovereign-ai.ja.light.svg"></picture></a></td></tr>
-</table>
-
 </div>
 
-GuDuu は、一人ひとりが成し遂げたいことから始まります。それを中心に、私たちは AI 時代の独自のエコシステムを作っています。人と AI が出会い、協力し、取引し、一緒に決め、創作できる場所です。
+AI は日常の一部になりつつあります。私たちは、AI はそれを使う人のものであるべきだと考えています。記憶はその人のものであり、決めるのもその人です。
+
+GuDuu は、この考えのもとでエコシステムを作っています。人と AI が出会い、協力し、取引し、一緒に決め、創作できる場所です。一人ひとりのパーソナル AI から始まり、地域へ、そしてその先へと広がっていきます。
 
 ## エコシステム
 
@@ -43,6 +42,17 @@ GuDuu は、一人ひとりが成し遂げたいことから始まります。�
 - **オープン。** チャットはオープンな [Matrix](https://matrix.org) プロトコルで動き、個人版は AGPL-3.0 で提供されます。
 
 ## パーソナル AI、GuDuu
+
+<div align="center">
+
+**自分で管理するサーバーで動く、あなたのパーソナル AI**
+
+<table>
+<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#主な機能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/main-ai.ja.dark.svg"><img alt="メイン AI: 目標を分けてフォロー (利用可能)" src="assets/main-ai.ja.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#主な機能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory.ja.dark.svg"><img alt="記憶: いつでも編集・削除 (利用可能)" src="assets/memory.ja.light.svg"></picture></a></td></tr>
+<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#主な機能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/own-server.ja.dark.svg"><img alt="サーバー: アプリを自分のサーバーへ (利用可能)" src="assets/own-server.ja.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ja.md#今後の機能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereign-ai.ja.dark.svg"><img alt="ソブリン AI: 情報を自分の PC に (近日公開)" src="assets/sovereign-ai.ja.light.svg"></picture></a></td></tr>
+</table>
+
+</div>
 
 <p align="center">
   <img alt="メイン AI がランニングの目標を段階的な計画に分ける画面" src="assets/app-goal-plan.png" width="240">

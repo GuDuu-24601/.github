@@ -2,23 +2,22 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="GuDuu，運行在自己伺服器上的個人 AI" src="assets/banner-light.png" width="680">
+  <img alt="GuDuu，人和 AI 共同的家園" src="assets/banner-light.png" width="680">
 </picture>
 
-### 你的個人 AI，運行在你掌控的伺服器上
+### 人和 AI 共同的家園
+
+身分 · 記憶 · 協作 · 交易 · 共治 · 創作
 
 **[🌐 官方網站](https://www.guduu.co) · [原始碼](https://github.com/GuDuu-24601/GuDuu) · [快速開始](https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#快速開始) · [路線圖](https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#路線圖) · [聯絡我們](https://github.com/GuDuu-24601/GuDuu/blob/main/CONTACT.md#繁體中文) · [✉️ support@guduu.co](mailto:support@guduu.co)**
 
 [English](https://github.com/GuDuu-24601/.github/blob/main/profile/README.md) · 繁體中文 · [日本語](https://github.com/GuDuu-24601/.github/blob/main/profile/README.ja.md) · [한국어](https://github.com/GuDuu-24601/.github/blob/main/profile/README.ko.md)
 
-<table>
-<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#主要功能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/main-ai.zh-TW.dark.svg"><img alt="主 AI: 把目標拆成步驟並跟進 (現在可用)" src="assets/main-ai.zh-TW.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#主要功能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory.zh-TW.dark.svg"><img alt="記憶: 隨時可以編輯或刪除 (現在可用)" src="assets/memory.zh-TW.light.svg"></picture></a></td></tr>
-<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#主要功能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/own-server.zh-TW.dark.svg"><img alt="自建伺服器: App 連接自己的伺服器 (現在可用)" src="assets/own-server.zh-TW.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#未來功能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereign-ai.zh-TW.dark.svg"><img alt="主權 AI: 隱私留在自己的電腦 (即將推出)" src="assets/sovereign-ai.zh-TW.light.svg"></picture></a></td></tr>
-</table>
-
 </div>
 
-GuDuu 從一個人和他想完成的事開始。以此為中心，我們正在建立屬於自己的 AI 時代生態，讓人和 AI 可以在這裡相遇、協作、交易、共同決策和創作。
+AI 正在成為日常生活的一部分。我們相信，AI 應該屬於它所服務的人：記憶歸自己，決定權也在自己手裡。
+
+GuDuu 正以此為信念建立一個生態，讓人和 AI 在這裡相遇、協作、交易、共同決策和創作。它從一個人的個人 AI 開始，延伸到社區，再到更遠的地方。
 
 ## 生態
 
@@ -43,6 +42,17 @@ GuDuu 從一個人和他想完成的事開始。以此為中心，我們正在�
 - **開放。** 聊天基於開放的 [Matrix](https://matrix.org) 協定，個人版採用 AGPL-3.0 授權。
 
 ## GuDuu 個人 AI
+
+<div align="center">
+
+**你的個人 AI，運行在你掌控的伺服器上**
+
+<table>
+<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#主要功能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/main-ai.zh-TW.dark.svg"><img alt="主 AI: 把目標拆成步驟並跟進 (現在可用)" src="assets/main-ai.zh-TW.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#主要功能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory.zh-TW.dark.svg"><img alt="記憶: 隨時可以編輯或刪除 (現在可用)" src="assets/memory.zh-TW.light.svg"></picture></a></td></tr>
+<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#主要功能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/own-server.zh-TW.dark.svg"><img alt="自建伺服器: App 連接自己的伺服器 (現在可用)" src="assets/own-server.zh-TW.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.zh-TW.md#未來功能"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereign-ai.zh-TW.dark.svg"><img alt="主權 AI: 隱私留在自己的電腦 (即將推出)" src="assets/sovereign-ai.zh-TW.light.svg"></picture></a></td></tr>
+</table>
+
+</div>
 
 <p align="center">
   <img alt="主 AI 把跑步目標拆成分步計劃" src="assets/app-goal-plan.png" width="240">

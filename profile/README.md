@@ -2,25 +2,24 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="GuDuu, personal AI on your own server" src="assets/banner-light.png" width="680">
+  <img alt="GuDuu, a home for people and AI" src="assets/banner-light.png" width="680">
 </picture>
 
-### Your personal AI, on a server you control
+### A home for people and AI
+
+Identity · Memory · Work · Trade · Governance · Creation
 
 **[🌐 Website](https://www.guduu.co) · [Source code](https://github.com/GuDuu-24601/GuDuu) · [Quick start](https://github.com/GuDuu-24601/GuDuu#quick-start) · [Roadmap](https://github.com/GuDuu-24601/GuDuu#roadmap) · [Contact](https://github.com/GuDuu-24601/GuDuu/blob/main/CONTACT.md) · [✉️ support@guduu.co](mailto:support@guduu.co)**
 
 English · [繁體中文](https://github.com/GuDuu-24601/.github/blob/main/profile/README.zh-TW.md) · [日本語](https://github.com/GuDuu-24601/.github/blob/main/profile/README.ja.md) · [한국어](https://github.com/GuDuu-24601/.github/blob/main/profile/README.ko.md)
 
-<table>
-<tr><td><a href="https://github.com/GuDuu-24601/GuDuu#what-it-does"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/main-ai.dark.svg"><img alt="Main AI: Turns goals into steps (Available)" src="assets/main-ai.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu#what-it-does"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory.dark.svg"><img alt="Memory: Edit or delete anytime (Available)" src="assets/memory.light.svg"></picture></a></td></tr>
-<tr><td><a href="https://github.com/GuDuu-24601/GuDuu#what-it-does"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/own-server.dark.svg"><img alt="Your server: App on your own server (Available)" src="assets/own-server.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu#what-is-coming"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereign-ai.dark.svg"><img alt="Sovereign AI: Private on your computer (Coming soon)" src="assets/sovereign-ai.light.svg"></picture></a></td></tr>
-</table>
-
 </div>
 
-GuDuu starts with one person and what they want to get done. Around that, we are building an
-ecosystem of our own for the AI age, where people and AI can meet, work, trade, decide and create
-together.
+AI is becoming part of everyday life. We believe it should belong to the people it serves: their
+memory stays theirs, and the decisions stay with them.
+
+GuDuu is building an ecosystem on that belief, where people and AI can meet, work, trade, decide
+and create together. It starts with a personal AI, and grows to your neighborhood and beyond.
 
 ## The ecosystem
 
@@ -51,6 +50,17 @@ carry your part of it with you.
   edition is AGPL-3.0.
 
 ## GuDuu, the personal AI
+
+<div align="center">
+
+**Your personal AI, on a server you control**
+
+<table>
+<tr><td><a href="https://github.com/GuDuu-24601/GuDuu#what-it-does"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/main-ai.dark.svg"><img alt="Main AI: Turns goals into steps (Available)" src="assets/main-ai.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu#what-it-does"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory.dark.svg"><img alt="Memory: Edit or delete anytime (Available)" src="assets/memory.light.svg"></picture></a></td></tr>
+<tr><td><a href="https://github.com/GuDuu-24601/GuDuu#what-it-does"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/own-server.dark.svg"><img alt="Your server: App on your own server (Available)" src="assets/own-server.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu#what-is-coming"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereign-ai.dark.svg"><img alt="Sovereign AI: Private on your computer (Coming soon)" src="assets/sovereign-ai.light.svg"></picture></a></td></tr>
+</table>
+
+</div>
 
 <p align="center">
   <img alt="Main AI turns a running goal into a step-by-step plan" src="assets/app-goal-plan.png" width="240">

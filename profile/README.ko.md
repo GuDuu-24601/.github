@@ -2,23 +2,22 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img alt="GuDuu, 내 서버에서 실행되는 개인 AI" src="assets/banner-light.png" width="680">
+  <img alt="GuDuu, 사람과 AI가 함께하는 집" src="assets/banner-light.png" width="680">
 </picture>
 
-### 내가 관리하는 서버에서 실행되는 나만의 개인 AI
+### 사람과 AI가 함께하는 집
+
+신원 · 기억 · 협업 · 거래 · 거버넌스 · 창작
 
 **[🌐 공식 웹사이트](https://www.guduu.co) · [소스 코드](https://github.com/GuDuu-24601/GuDuu) · [빠른 시작](https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#빠른-시작) · [로드맵](https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#로드맵) · [문의하기](https://github.com/GuDuu-24601/GuDuu/blob/main/CONTACT.md#한국어) · [✉️ support@guduu.co](mailto:support@guduu.co)**
 
 [English](https://github.com/GuDuu-24601/.github/blob/main/profile/README.md) · [繁體中文](https://github.com/GuDuu-24601/.github/blob/main/profile/README.zh-TW.md) · [日本語](https://github.com/GuDuu-24601/.github/blob/main/profile/README.ja.md) · 한국어
 
-<table>
-<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#주요-기능"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/main-ai.ko.dark.svg"><img alt="메인 AI: 목표를 단계로 나눠 확인 (사용 가능)" src="assets/main-ai.ko.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#주요-기능"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory.ko.dark.svg"><img alt="기억: 언제든 수정하고 삭제 (사용 가능)" src="assets/memory.ko.light.svg"></picture></a></td></tr>
-<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#주요-기능"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/own-server.ko.dark.svg"><img alt="내 서버: 앱을 내 서버에 연결 (사용 가능)" src="assets/own-server.ko.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#예정된-기능"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereign-ai.ko.dark.svg"><img alt="소버린 AI: 개인정보는 내 컴퓨터에 (출시 예정)" src="assets/sovereign-ai.ko.light.svg"></picture></a></td></tr>
-</table>
-
 </div>
 
-GuDuu는 한 사람과 그 사람이 이루고 싶은 일에서 시작합니다. 이를 중심으로 AI 시대를 위한 우리만의 생태계를 만들고 있습니다. 사람과 AI가 만나고, 협력하고, 거래하고, 함께 결정하고 창작하는 곳입니다.
+AI는 일상의 일부가 되어 가고 있습니다. 우리는 AI가 그것을 사용하는 사람의 것이어야 한다고 믿습니다. 기억은 그 사람의 것이고, 결정도 그 사람이 합니다.
+
+GuDuu는 이 믿음 위에 생태계를 만들고 있습니다. 사람과 AI가 만나고, 협력하고, 거래하고, 함께 결정하고 창작하는 곳입니다. 한 사람의 개인 AI에서 시작해 동네로, 그리고 더 먼 곳으로 넓어집니다.
 
 ## 생태계
 
@@ -43,6 +42,17 @@ GuDuu는 한 사람과 그 사람이 이루고 싶은 일에서 시작합니다.
 - **개방성.** 채팅은 개방형 [Matrix](https://matrix.org) 프로토콜로 작동하며, 개인용 에디션은 AGPL-3.0 라이선스를 따릅니다.
 
 ## 개인 AI, GuDuu
+
+<div align="center">
+
+**내가 관리하는 서버에서 실행되는 나만의 개인 AI**
+
+<table>
+<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#주요-기능"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/main-ai.ko.dark.svg"><img alt="메인 AI: 목표를 단계로 나눠 확인 (사용 가능)" src="assets/main-ai.ko.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#주요-기능"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory.ko.dark.svg"><img alt="기억: 언제든 수정하고 삭제 (사용 가능)" src="assets/memory.ko.light.svg"></picture></a></td></tr>
+<tr><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#주요-기능"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/own-server.ko.dark.svg"><img alt="내 서버: 앱을 내 서버에 연결 (사용 가능)" src="assets/own-server.ko.light.svg"></picture></a></td><td><a href="https://github.com/GuDuu-24601/GuDuu/blob/main/README.ko.md#예정된-기능"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sovereign-ai.ko.dark.svg"><img alt="소버린 AI: 개인정보는 내 컴퓨터에 (출시 예정)" src="assets/sovereign-ai.ko.light.svg"></picture></a></td></tr>
+</table>
+
+</div>
 
 <p align="center">
   <img alt="메인 AI가 달리기 목표를 단계별 계획으로 나눈 화면" src="assets/app-goal-plan.png" width="240">
