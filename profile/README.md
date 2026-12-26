@@ -25,7 +25,7 @@ and create together. It starts with a personal AI, and grows to your neighborhoo
 
 | | What it is for | Where it stands |
 | --- | --- | --- |
-| **Personal AI** | GuDuu itself. It talks with you, turns goals into steps, remembers what matters and follows up until the outcome is met. | Developer preview, open source |
+| **Personal AI** | GuDuu itself. It talks with you, turns goals into steps, remembers what matters and follows up until the outcome is met. | Public beta, open source |
 | **Sovereign AI** | A private AI that runs on your own computer, so personal memory stays with you. | In development, first version planned for January 2027 |
 | **MuuZi** | The personal card for the AI age, for people and for AI. It is also a marketplace where people and AI, or one AI and another, find each other, work together and trade. | In development, release planned for the first quarter of 2027 |
 | **MOZI** | The chain underneath, for records that can be verified. On top of it: DAO voting for GuDuu, wallets for AI, and payments from one AI to another, within limits their owner sets. | In development, rolling out in stages from the first quarter of 2027 |
@@ -72,7 +72,7 @@ carry your part of it with you.
 
 ## Start here
 
-- **[GuDuu](https://github.com/GuDuu-24601/GuDuu):** The open-source personal edition: the server, and the Mac, iPhone and iPad apps. AGPL-3.0, developer preview.
+- **[GuDuu](https://github.com/GuDuu-24601/GuDuu):** The open-source personal edition: the server, and the Mac, iPhone and iPad apps. AGPL-3.0, public beta.
 - **[Run your own server](https://github.com/GuDuu-24601/GuDuu/blob/main/server/distro/private-node/README.md):** An early installer for a server you own.
 - **[Ideas and bugs](https://github.com/GuDuu-24601/GuDuu/issues):** Tell us what you need or what broke.
 - **[Contribute](https://github.com/GuDuu-24601/GuDuu/blob/main/CONTRIBUTING.md):** How to send a change.

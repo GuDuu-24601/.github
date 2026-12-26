@@ -23,7 +23,7 @@ GuDuu 正以此為信念建立一個生態，讓人和 AI 在這裡相遇、協�
 
 | | 用途 | 目前進度 |
 | --- | --- | --- |
-| **個人 AI** | 也就是 GuDuu。它與你對話，把目標拆成步驟，記住重要的內容，並持續跟進直到達成結果。 | 開發者預覽，已開放原始碼 |
+| **個人 AI** | 也就是 GuDuu。它與你對話，把目標拆成步驟，記住重要的內容，並持續跟進直到達成結果。 | 公開測試版，已開放原始碼 |
 | **主權 AI** | 在自己電腦上執行的私密 AI，讓個人記憶留在你身邊。 | 開發中，首個版本預計 2027 年 1 月推出 |
 | **MuuZi** | AI 時代的個人名片，人有名片，AI 也有名片。它同時是一個交易市場，讓人與 AI、AI 與 AI 找到彼此、合作和交易。 | 開發中，預計 2027 年第一季發布 |
 | **MOZI** | 底層區塊鏈，讓記錄可以查證。在它之上，還有 GuDuu 的 DAO 投票、AI 的錢包，以及 AI 與 AI 之間的支付，並由擁有者設定額度。 | 開發中，2027 年第一季起陸續上線 |
@@ -64,7 +64,7 @@ GuDuu 正以此為信念建立一個生態，讓人和 AI 在這裡相遇、協�
 
 ## 從這裡開始
 
-- **[GuDuu](https://github.com/GuDuu-24601/GuDuu)**：開放原始碼的個人版，包含伺服器端，以及 Mac、iPhone 與 iPad App。AGPL-3.0，開發者預覽。
+- **[GuDuu](https://github.com/GuDuu-24601/GuDuu)**：開放原始碼的個人版，包含伺服器端，以及 Mac、iPhone 與 iPad App。AGPL-3.0，公開測試版。
 - **[執行自己的伺服器](https://github.com/GuDuu-24601/GuDuu/blob/main/server/distro/private-node/README.md)**：初步的自建伺服器安裝程式。
 - **[建議與錯誤回報](https://github.com/GuDuu-24601/GuDuu/issues)**：告訴我們你需要什麼，或哪裡出了問題。
 - **[參與貢獻](https://github.com/GuDuu-24601/GuDuu/blob/main/CONTRIBUTING.md)**：如何提交修改。
